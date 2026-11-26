@@ -1,0 +1,44 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files
+*.nc
+*.nc4
+*.zarr/
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.tif
+*.tiff
+*.grib
+*.grb
+*.csv
+
+# Archives
+*.zip
+*.tar
+*.gz
+
+# Figures and outputs (delete these lines if you want figures in the repo)
+*.png
+*.jpg
+*.pdf
+
+# Environments and secrets
+.venv/
+venv/
+.env
+
+# Editor and system files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
