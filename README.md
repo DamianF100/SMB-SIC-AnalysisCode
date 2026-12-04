@@ -2,7 +2,7 @@
 
 Jupyter notebooks for the figures of *Common drivers for Antarctic sea ice decline and SMB increases reveal two possible futures* (submitted to *Weather and Climate Dynamics*).
 
-The processed time series, change maps and model masks are published on Zenodo: **[DOI of the data record]**. Figures that show maps also need the large model and satellite files, which are available from their original archives (see [Data](#data)).
+The processed time series, change maps and model masks are published on Zenodo: 10.5281/zenodo.24834805. Figures that show maps also need the large model and satellite files, which are available from their original archives (see [Data](#data)).
 
 ## Quick start
 
@@ -89,12 +89,12 @@ figures/                       output figures
 
 | Data | Folder | Source |
 |---|---|---|
-| HCLIM and RACMO2.4p1 output (`pr`, `evspsbl`, `siconca`, `tas`) | `data/models/<run>/` | **[archive and DOI of the PolarRES RCM output]** |
-| CMIP6 CESM2 and MPI-ESM1-2-LR, historical and SSP3-7.0 (`pr`, `evspsbl`, `tos`, `psl`) | `data/cmip6/<model>/` | ESGF, https://esgf.llnl.gov (CESM2 member r4i1p1f1; MPI-ESM1-2-LR member **[member]**) |
+| HCLIM and RACMO2.4p1 output (`pr`, `evspsbl`, `siconca`, `tas`) | `data/models/<run>/` | https://cordex.dmi.dk/thredds/fileServer/esg_cordex/PolarRes/ANT-12 |
+| CMIP6 CESM2 and MPI-ESM1-2-LR, historical and SSP3-7.0 (`pr`, `evspsbl`, `tos`, `psl`) | `data/cmip6/<model>/` | ESGF, https://esgf.llnl.gov (CESM2 member r11i1p1f1; MPI-ESM1-2-LR member r1i1p1f1) |
 | GRACE mass change, ESA Antarctic Ice Sheet CCI, gravimetric mass balance, basin product v5.2 | `data/obs/grace/` | https://doi.org/10.5281/zenodo.20628977 |
-| Ice discharge for four bed topographies, and balance discharge | `data/obs/discharge/` | **[source and reference]** |
-| OSI SAF sea ice concentration climate data record, OSI-450-a1 and interim OSI-430-a | `data/obs/seaice/osisaf/` | EUMETSAT OSI SAF, https://osi-saf.eumetsat.int |
-| ESA CCI sea ice concentration **[version]** | `data/obs/seaice/esacci/` | ESA Climate Change Initiative, https://climate.esa.int |
+| Ice discharge for four bed topographies, and balance discharge | `data/obs/discharge/` | https://doi.org/10.5281/zenodo.15826972 |
+| OSI SAF sea ice concentration climate data record, OSI-450-a1 and interim OSI-430-a | `data/obs/seaice/osisaf/` | EUMETSAT OSI SAF, https://osi-saf.eumetsat.int or https://cds.climate.copernicus.eu/datasets/satellite-sea-ice-concentration|
+| ESA CCI sea ice concentration Version 3 | `data/obs/seaice/esacci/` | ESA Climate Change Initiative, https://climate.esa.int or https://cds.climate.copernicus.eu/datasets/satellite-sea-ice-concentration|
 | Bedmap2 surface elevation (Fretwell et al., 2013) | `data/obs/bedmap2/` | British Antarctic Survey, https://www.bas.ac.uk/project/bedmap-2/ |
 | Observed SAM (Marshall, 2003) and Niño 3.4 (ERSSTv5) | `data/obs/indices/` | downloaded by the notebooks from BAS and NOAA PSL |
 
@@ -104,4 +104,4 @@ Python 3.10 or newer and the packages in `requirements.txt`. `wcd_style.py` sets
 
 ## Licence
 
-Code: **[licence, e.g. MIT]**. Data: see the Zenodo record.
+Code: MIT. Data: see the Zenodo record.
