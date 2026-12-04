@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+xarray
+netCDF4
+dask
+matplotlib
+cartopy
+shapely
+pymannkendall
+pycwt
+cmcrameri
+rioxarray

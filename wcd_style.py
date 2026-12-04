@@ -1,8 +1,5 @@
 """
-Shared figure style for the WCD paper (Copernicus, copernicus.cls).
-
-Import this at the top of every plotting script so all figures share the
-same font, sizes, line widths and export settings:
+Shared figure style: font, sizes, line widths and export settings.
 
     import wcd_style as ws
     ws.apply()
@@ -10,17 +7,17 @@ same font, sizes, line widths and export settings:
     ...
     ws.save(fig, "f07")
 
-Widths follow the Copernicus template:
-    figure*  (two-column) -> \\includegraphics[width=12cm]
-    figure   (one-column) -> \\includegraphics[width=8.3cm]
-Figures are saved at exactly these widths (no bbox_inches="tight"), so LaTeX
-does not rescale them and the font sizes below stay what they say.
+Figures are drawn at their final printed width (12 cm for two-column and
+8.3 cm for one-column figures in Copernicus journals) and saved without
+cropping, so the font sizes below are the printed sizes.
 """
 
 from pathlib import Path
 
 import matplotlib as mpl
 from matplotlib.font_manager import fontManager
+
+from paths import FIGURES
 
 # ------------------------------------------------------------------ sizes
 CM = 1 / 2.54
@@ -39,7 +36,7 @@ GRID_COLOR = "0.45"
 LABEL_GREY = "0.35"     # secondary text (map grid labels)
 
 # ------------------------------------------------------------------ output
-OUT_DIR = Path(r"D:\PolarRESHackthon\Paper V3")
+OUT_DIR = FIGURES
 
 
 # ------------------------------------------------------------------ font

@@ -5,6 +5,10 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
+# Data and figures (see README)
+data/
+figures/
+
 # Data files
 *.nc
 *.nc4
