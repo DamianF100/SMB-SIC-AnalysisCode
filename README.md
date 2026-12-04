@@ -75,7 +75,7 @@ data/
 │   ├── discharge/csv/<bed>/AIS_discharge_<bed>_IMAU.csv
 │   ├── discharge/balance/balance_discharge.nc
 │   ├── seaice/osisaf/         OSI SAF monthly sea ice concentration
-│   ├── seaice/esacci/         ESA CCI monthly sea ice concentration (Processing only)
+│   ├── seaice/esacci/         ESA CCI monthly sea ice concentration
 │   ├── bedmap2/bedmap2_surface.tif
 │   └── indices/               observed SAM and Niño 3.4 (downloaded automatically)
 ├── processed/                 written by Processing/
