@@ -10,9 +10,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 DATA_DIR = ROOT / "data"
 
-# Zenodo record of this paper: monthly time series and the model masks
+# Zenodo record of this paper: monthly time series, change maps and model masks
 ZENODO = DATA_DIR / "zenodo"
 MASKS = ZENODO / "masks"          # one folder per model grid, e.g. masks/RACMO_MPI/
+CHANGEMAPS = ZENODO / "changemaps"  # 1995-2014 means and 2080-2099 changes on the RCM grids
 
 # Third-party data (see README.md for where to download them)
 MODELS = DATA_DIR / "models"      # RCM output, one folder per run, e.g. models/RACMO_MPI/
